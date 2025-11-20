@@ -1,0 +1,18 @@
+<h1 class="page-title">Image Gallery</h1>
+
+<div class="gallery-container">
+  <div class="gallery">
+    <div class="item" *ngFor="let img of images">
+      <img [src]="img" alt="Gallery Image" (click)="openImage(img)">
+    </div>
+  </div>
+</div>
+
+<!-- Modal -->
+<div class="modal" *ngIf="selectedImage">
+  <div class="overlay" (click)="closeModal()"></div>
+  <div class="modal-content">
+    <img [src]="selectedImage" alt="Selected Image">
+    <button class="close-btn" (click)="closeModal()">×</button>
+  </div>
+</div>

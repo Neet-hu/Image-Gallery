@@ -1,0 +1,125 @@
+/* Page Background – soft neutral gradient */
+:host {
+  display: block;
+  min-height: 100vh;
+  padding: 40px;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec); /* calm gray-blue gradient */
+  color: #333;
+}
+
+/* Page Title */
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #1f2a37; /* dark slate color */
+}
+
+/* Gallery Card Container */
+.gallery-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px;
+  background-color: #ffffffee; /* subtle white with slight transparency */
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08); /* soft shadow for depth */
+}
+
+/* Responsive Grid */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+.item img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.item img:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Modal */
+/* Modal covering full screen */
+
+
+
+/* Modal covering full screen */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  background: rgba(0, 0, 0, 0.7); /* dim background */
+  padding: 20px;
+  overflow: auto; /* allows scrolling if image really exceeds viewport */
+}
+
+/* Overlay */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+/* Modal content container */
+.modal-content {
+  position: relative;
+  z-index: 101;
+  max-width: 100%;  /* container can stretch */
+  max-height: 100%; /* container can stretch */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Image inside modal */
+.modal-content img {
+  width: auto;         /* keep natural width */
+  height: auto;        /* keep natural height */
+  max-width: 100vw;    /* scale down if wider than viewport */
+  max-height: 100vh;   /* scale down if taller than viewport */
+  object-fit: contain; /* fit entire image inside modal */
+  border-radius: 10px;
+  display: block;
+}
+
+/* Close button (optional) */
+.close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(31,42,55,0.8);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease;
+}
+
+.close-btn:hover {
+  transform: scale(1.1);
+}
+
+ /* Modal covers full screen */
